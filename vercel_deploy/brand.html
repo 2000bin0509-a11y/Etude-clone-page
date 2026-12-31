@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>에뛰드 clone – Etude</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icon/fvc.png">
+    <meta name="description" content="에뛰드 clone (비공식) 메인 페이지">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="common.js" defer></script>
+    <script src="script.js" defer></script>
+    <meta name="robots" content="noindex">
+</head>
+
+<body>
+    <header class="nav">
+        <a class="logo" href="#"><img src="images/icon/logo.svg" alt="ETUDE"></a>
+        <ul class="menu">
+            <li><a href="#" class="mega-btn" aria-expanded="false" aria-controls="mega">PRODUCT</a><span class="new">NEW</span></li>
+            <li><a href="#" class="mega-btn" aria-expanded="false" aria-controls="mega-brand">BRAND</a></li>
+            <li><a href="#">MAKEUP LOOK</a></li>
+            <li><a href="#">STORE</a></li>
+        </ul>
+        <div class="icons">
+            <button aria-label="검색" class="search-btn" aria-controls="search"><svg viewBox="0 0 20 20">
+                    <circle cx="8.5" cy="8.5" r="7" />
+                    <path d="M13.7 13.7 18.5 18.5" />
+                </svg></button>
+            <button aria-label="메뉴" class="menu-btn" aria-expanded="false" aria-controls="gnb"><svg viewBox="0 0 20 20">
+                    <path class="l1" d="M2 3.5h16" />
+                    <path class="l2" d="M2 10h16" />
+                    <path class="l3" d="M2 16.5h16" />
+                </svg></button>
+        </div>
+    </header>
+
+    <!-- PRODUCT 메뉴 모달 -->
+    <div class="mega" id="mega" aria-label="PRODUCT 메뉴">
+        <div class="mega-col mega-first">
+            <a class="lg-txt" href="#">신제품<svg viewBox="0 0 12 20" aria-hidden="true"><path d="m2 2 8 8-8 8" /></svg></a>
+            <a class="lg-txt" href="#">전체보기<svg viewBox="0 0 12 20" aria-hidden="true"><path d="m2 2 8 8-8 8" /></svg></a>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">아이</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">싱글섀도우</a></li>
+                <li><a href="#">아이팔레트</a></li>
+                <li><a href="#">마스카라</a></li>
+                <li><a href="#">아이라이너</a></li>
+                <li><a href="#">아이브라우</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">립</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">립스틱</a></li>
+                <li><a href="#">틴트</a></li>
+                <li><a href="#">글로스</a></li>
+                <li><a href="#">립펜슬</a></li>
+                <li><a href="#">립케어</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">페이스</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">베이스·프라이머</a></li>
+                <li><a href="#">쿠션·파운데이션</a></li>
+                <li><a href="#">BB·컨실러</a></li>
+                <li><a href="#">팩트·파우더</a></li>
+                <li><a href="#">컨투어링·하이라이터</a></li>
+                <li><a href="#">블러셔</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">스킨케어</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">토너·패드</a></li>
+                <li><a href="#">에멀전</a></li>
+                <li><a href="#">에센스·세럼</a></li>
+                <li><a href="#">크림·밤</a></li>
+                <li><a href="#">선케어</a></li>
+                <li><a href="#">세트</a></li>
+                <li><a href="#">기타</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">마스크·팩</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">시트마스크</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">클렌저</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">페이셜 클렌징</a></li>
+                <li><a href="#">메이크업 클렌징</a></li>
+                <li><a href="#">필링·스크럽</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">헤어</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">컬러·스타일링</a></li>
+            </ul>
+        </div>
+        <div class="mega-col">
+            <strong class="lg-txt">툴</strong>
+            <ul class="sm-txt">
+                <li><a href="#">전체</a></li>
+                <li><a href="#">브러쉬</a></li>
+                <li><a href="#">헤어도구</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- BRAND 메뉴 모달 -->
+    <div class="mega mega-brand" id="mega-brand" aria-label="BRAND 메뉴">
+        <a class="about" href="#">About BRAND</a>
+        <a href="#">뷰티즌</a>
+        <a href="#">지구를 위한 활동</a>
+    </div>
+
+    <nav class="gnb" id="gnb" aria-label="전체 메뉴">
+        <ul class="gnb-list">
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>BRAND</span></button>
+                <ul class="gnb-sub" style="--w:188">
+                    <li><a href="#">About BRAND<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">뷰티즌<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">지구를 위한 활동<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                </ul>
+            </li>
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>PRODUCT</span></button>
+                <ul class="gnb-sub" style="--w:180">
+                    <li><a href="#">신제품 모아보기<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li class="gnb-cat"><strong>카테고리</strong>
+                        <ul>
+                            <li><a href="#">전체</a></li>
+                            <li><a href="#">아이</a></li>
+                            <li><a href="#">립</a></li>
+                            <li><a href="#">페이스</a></li>
+                            <li><a href="#">스킨케어</a></li>
+                            <li><a href="#">마스크·팩</a></li>
+                            <li><a href="#">클렌저</a></li>
+                            <li><a href="#">헤어</a></li>
+                            <li><a href="#">툴</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li><button type="button" class="gnb-main"><span>MAKEUP LOOK</span></button></li>
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>@brandofficial</span></button>
+                <ul class="gnb-sub" style="--w:147">
+                    <li><a href="#">Instagram<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">Tiktok<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                </ul>
+            </li>
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>STORE</span></button>
+                <ul class="gnb-sub" style="--w:147">
+                    <li><a href="#">온라인<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">오프라인<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                </ul>
+            </li>
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>CONTACT</span></button>
+                <ul class="gnb-sub" style="--w:147">
+                    <li><a href="#">공지사항<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">FAQ<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">고객문의<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                </ul>
+            </li>
+            <li><button type="button" class="gnb-main" aria-expanded="false"><span>MEMBERSHIP</span></button>
+                <ul class="gnb-sub" style="--w:147">
+                    <li><a href="#">핑크멤버십<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                    <li><a href="#">뷰티포인트<svg viewBox="0 0 12 20" aria-hidden="true">
+                                <path d="m1 1 9 9-9 9" />
+                            </svg></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="search" id="search" role="dialog" aria-modal="true" aria-label="상품 검색">
+        <div class="q-panel">
+            <a class="q-logo" href="#">BRAND</a>
+            <button type="button" class="q-close" aria-label="검색 닫기"><svg viewBox="0 0 22 22" aria-hidden="true">
+                    <path d="M1 1l20 20M21 1 1 21" />
+                </svg></button>
+            <h2>Search For Products</h2>
+            <form class="q-box">
+                <input type="search" aria-label="검색어" placeholder="#립케어 강자! 진저슈가">
+                <button type="submit" aria-label="검색하기"><svg viewBox="0 0 22 22" aria-hidden="true">
+                        <circle cx="10" cy="10" r="9" />
+                        <path d="m16.500 16.500 4.500 4.500" />
+                    </svg></button>
+            </form>
+            <div class="q-tags">
+                <p class="q-trend">TREND <b>#TAG</b></p>
+                <button type="button" class="q-chip" style="--x:681;--w:138">신제품 모아보기</button>
+                <button type="button" class="q-chip" style="--x:843;--w:92">진저슈가</button>
+                <button type="button" class="q-chip" style="--x:959;--w:157">플레이 컬러 아이즈</button>
+                <button type="button" class="q-chip" style="--x:1140;--w:62">순정</button>
+                <button type="button" class="q-chip" style="--x:1226;--w:62">비건</button>
+                <button type="button" class="q-chip" style="--x:1313;--w:96">픽싱틴트</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero" aria-label="메인 슬라이드">
+            <div class="track">
+                <div class="slide" style="background-image:url('images/hero/hero1.jpg')">
+                    <a class="slide-link" href="duotint.html" aria-label="듀오 픽싱 틴트 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>멀멀 리본으로 2중 잠금!</h2>
+                        <p>밀착 벨벳 픽싱과 영롱 코팅 글로스의 듀오 픽싱 틴트</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('images/hero/hero2.jpg')">
+                    <a class="slide-link" href="mascara.html" aria-label="컬 픽스 마스카라 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>#노 글루 #롱 래쉬</h2>
+                        <p>바르는 순간 촘촘하게 래쉬-업 되는 마스카라</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('images/hero/hero3.jpg')">
+                    <a class="slide-link" href="lipserum.html" aria-label="진저슈가 립 세럼 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>진저슈가 찐팬 조효진 공동개발</h2>
+                        <p>입술 마를 틈없는 초밀착 고보습 컬러 립세럼</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('images/hero/hero4.jpg')">
+                    <a class="slide-link" href="tint.html" aria-label="포근 픽싱 틴트 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>포근 픽싱 틴트</h2>
+                        <p>포근한 팁으로 입술을 감싸안아 연출하는 픽싱 블러링</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('images/hero/hero5.jpg')">
+                    <a class="slide-link" href="volumer.html" aria-label="님프 광채 볼류머 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>님프 광채 볼류머</h2>
+                        <p>촉촉함과 광채를 극대화 시켜주는 메이크업 멀티 광크림</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image:url('images/hero/hero6.jpg')">
+                    <a class="slide-link" href="palette.html" aria-label="마이 쁘띠 팔레트 상품 페이지"></a>
+                    <div class="copy">
+                        <h2>마이 쁘띠 팔레트</h2>
+                        <p>파우치가 가벼워지는 올인원 2단 쁘띠 포켓 팔레트</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lines">
+                <div class="long"></div>
+                <div class="short"></div>
+                <div class="hits"></div>
+            </div>
+        </section>
+        <section class="popular" aria-label="인기 상품">
+            <ul>
+                <li class="product has-link">
+                    <a class="product-link" href="volumer.html" aria-label="님프 광채 볼류머 상품 페이지"></a>
+                    <img src="images/product/pr1.png" alt="님프 광채 볼류머">
+                    <h3>님프 광채 볼류머</h3>
+                    <p><span>20,000</span><em>원</em></p>
+                </li>
+                <li class="product has-link">
+                    <a class="product-link" href="lipmask.html" aria-label="진저슈가 오버나이트 립 마스크 상품 페이지"></a>
+                    <img src="images/product/pr2.png" alt="진저슈가 오버나이트 립 마스크">
+                    <h3>진저슈가 오버나이트 립 마스크</h3>
+                    <p><span>11,000</span><em>원</em></p>
+                </li>
+                <li class="product has-link">
+                    <a class="product-link" href="mascara.html" aria-label="컬 픽스 마스카라 상품 페이지"></a>
+                    <img src="images/product/pr3.png" alt="컬 픽스 마스카라">
+                    <h3>컬 픽스 마스카라</h3>
+                    <p><span>16,000</span><em>원</em></p>
+                </li>
+                <li class="product has-link">
+                    <a class="product-link" href="powder.html" aria-label="그림자 쉐딩 상품 페이지"></a>
+                    <img src="images/product/pr4.png" alt="그림자 쉐딩">
+                    <h3>그림자 쉐딩</h3>
+                    <p><span>20,000</span><em>원</em></p>
+                </li>
+                <li class="product has-link">
+                    <a class="product-link" href="palette.html" aria-label="마이 쁘띠 팔레트 상품 페이지"></a>
+                    <!-- src를 상품 이미지 경로로 교체 -->
+                    <img src="images/product/pr5.png" alt="마이 쁘띠 팔레트">
+                    <h3>마이 쁘띠 팔레트</h3>
+                    <p><span>26,000</span><em>원</em></p>
+                </li>
+            </ul>
+        </section>
+        <section class="look" aria-label="Makeup Look">
+            <!-- 배경 이미지: src 교체 -->
+            <img class="bg" src="images/contents/Smeared_lipstick.png" alt="">
+            <div class="sec-head">
+                <h2 class="sec-title"><svg class="sec-icon icon-brush" viewBox="0 0 26 32" aria-hidden="true"><g transform="rotate(35 13 16)"><path fill="#FF8FA8" d="M13 1C9 3.500 6.500 7 7.500 11.500l1 2.500h9l1-2.500C19.500 7 17 3.500 13 1z"/><path fill="#FFD600" d="M8.500 14h9l-1 5h-7z"/><path fill="#fff" d="M10.500 19h5l-.7 10a1.800 1.800 0 0 1-3.600 0z"/></g><path fill="#FF8FA8" stroke="none" d="M22.500 21.500a1.600 1.600 0 1 0 .1 0zM19 26.500a1.100 1.100 0 1 0 .1 0z"/></svg>Makeup Look</h2>
+                <p class="sec-sub">지금 나에게 어울리는 메이크업 룩은?</p>
+                <a class="btn" href="#">View More</a>
+                <a class="sec-all" href="#">메이크업룩 전체보기<svg viewBox="0 0 8 14" aria-hidden="true"><path d="m1 1 6 6-6 6"/></svg></a>
+            </div>
+            <img class="pic" src="images/contents/pettie_makeup_main.jpg" alt="메이크업 룩">
+        </section>
+        <section class="palette" aria-label="My petite palette">
+            <h2>My petite palette</h2>
+            <div class="boxes">
+                <a class="box" href="palette.html" aria-label="EYE #올인원 #쁘띠포켓 마이 쁘띠 팔레트 만나러가기">
+                    <img src="images/contents/contents1.jpg" alt="EYE">
+                    <span class="hover-copy"><span class="hc-tags">#올인원 #쁘띠포켓</span><strong>마이 쁘띠 팔레트 만나러가기</strong></span>
+                    <span class="cat">EYE</span>
+                    <span class="round"><svg viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M2 10h15M12 5l5 5-5 5" />
+                        </svg></span>
+                </a>
+                <a class="box" href="tint.html" aria-label="LIP #포근픽싱 #은은컬링 포근 픽싱 틴트 만나러가기">
+                    <img src="images/contents/contents2.jpg" alt="LIP">
+                    <span class="hover-copy"><span class="hc-tags">#포근픽싱 #은은컬링</span><strong>포근 픽싱 틴트 만나러가기</strong></span>
+                    <span class="cat">LIP</span>
+                    <span class="round"><svg viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M2 10h15M12 5l5 5-5 5" />
+                        </svg></span>
+                </a>
+            </div>
+        </section>
+        <section class="shop" aria-label="순정 상품">
+            <div class="sec-head">
+                <h2 class="sec-title"><svg class="sec-icon icon-drop" viewBox="0 0 24 26" aria-hidden="true"><path class="f" d="M12 2.500C12 2.500 4.500 11 4.500 16.500a7.500 7.500 0 0 0 15 0C19.500 11 12 2.500 12 2.500z"/><path d="M8.500 16.500a3.500 3.500 0 0 0 3 3.500"/></svg>SOON JUNG</h2>
+                <p class="sec-sub"><span class="n">30</span>년 History, 저자극 검증 System</p>
+                <a class="btn" href="#">View More</a>
+                <a class="sec-all" href="#">순정 전체보기<svg viewBox="0 0 8 14" aria-hidden="true"><path d="m1 1 6 6-6 6"/></svg></a>
+            </div>
+            <img class="large" src="images/buy/main.png" alt="순정 라인 비주얼">
+            <ul>
+                <li class="card has-link">
+                    <a class="product-link" href="soonjung1.html" aria-label="순정 2x 베리어 보습 크림 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/1-1.jpg" alt="순정 2x 베리어 보습 크림"><img
+                            class="model" src="images/buy/1.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#보습크림 #순정</p>
+                        <h3>순정 2x 베리어 보습 크림 60ml</h3>
+                        <p class="price"><b class="num">17,000</b><span>원</span></p>
+                    </div>
+                </li>
+                <li class="card has-link">
+                    <a class="product-link" href="soonjung2.html" aria-label="순정 약산성 5.5 폼 클렌저 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/2-2.jpg" alt="순정 약산성 5.5 폼 클렌저"><img
+                            class="model" src="images/buy/2.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#순정 #약산성 #폼클렌징</p>
+                        <h3>순정 약산성 5.5 폼 클렌저 150ml</h3>
+                        <p class="price"><b class="num">12,000</b><span>원</span></p>
+                    </div>
+                </li>
+                <li class="card has-link">
+                    <a class="product-link" href="soonjung3.html" aria-label="순정 수분 베리어 크림 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/3-3.jpg" alt="순정 수분 베리어 크림"><img class="model"
+                            src="images/buy/3.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#수분크림 #순정</p>
+                        <h3>순정 수분 베리어 크림 75ml</h3>
+                        <p class="price"><b class="num">22,000</b><span>원</span></p>
+                    </div>
+                </li>
+                <li class="card has-link">
+                    <a class="product-link" href="soonjung4.html" aria-label="순정 판텐소사이드 10 시카 밤 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/6-6.jpg" alt="순정 판텐소사이드™ 10 시카 밤"><img
+                            class="model" src="images/buy/6.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#보습력업 #집중진정</p>
+                        <h3>순정 판텐소사이드™ 10 시카 밤 50ml</h3>
+                        <p class="price"><b class="num">25,000</b><span>원</span></p>
+                    </div>
+                </li>
+                <li class="card opt has-link">
+                    <a class="product-link" href="soonjung5.html" aria-label="순정 약산성 5.5 진정 토너 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/5-5.jpg" alt="순정 약산성 5.5 진정 토너"><img
+                            class="model" src="images/buy/5.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#순정 #약산성</p>
+                        <h3>순정 약산성 5.5 진정 토너 100ml</h3>
+                        <div class="swatches">
+                            <button type="button" data-img="images/buy/5-5.jpg" aria-label="옵션 1"
+                                data-name="순정 약산성 5.5 진정 토너 100ml" data-price="12,000" aria-pressed="true"><img
+                                    src="images/buy/5-5.jpg" alt=""></button>
+                            <button type="button" data-img="images/buy/5-5_200ml.png" aria-label="옵션 2"
+                                data-name="순정 약산성 5.5 폼 클렌저 200ml" data-price="16,000" aria-pressed="false"><img
+                                    src="images/buy/5-5_200ml.png" alt="200ml"></button>
+                            <button type="button" data-img="images/buy/5-5_500ml.png" aria-label="옵션 3"
+                                data-name="순정 약산성 5.5 폼 클렌저 500ml" data-price="30,000" aria-pressed="false"><img
+                                    src="images/buy/5-5_500ml.png" alt="500ml"></button>
+                        </div>
+                        <p class="price"><b class="num">12,000</b><span>원</span></p>
+                    </div>
+                </li>
+                <li class="card opt has-link">
+                    <a class="product-link" href="soonjung6.html" aria-label="순정 약산성 6.5 휩 클렌저 상품 페이지"></a>
+                    <div class="frame"><img class="thumb" src="images/buy/4-4.jpg" alt="순정 약산성 6.5 휩 클렌저"><img
+                            class="model" src="images/buy/4.jpg" alt=""></div>
+                    <div class="info">
+                        <p class="tags">#순정 #약산성</p>
+                        <h3>순정 약산성 6.5 휩 클렌저 100ml</h3>
+                        <div class="swatches">
+                            <button type="button" data-img="images/buy/4-4.jpg" aria-label="옵션 1"
+                                data-name="순정 약산성 6.5 휩 클렌저 100ml" data-price="11,000" aria-pressed="true"><img
+                                    src="images/buy/4-4.jpg" alt=""></button>
+                            <button type="button" data-img="images/buy/4-4_150ml.png" aria-label="옵션 2"
+                                data-name="순정 약산성 6.5 휩 클렌저 150ml" data-price="16,000" aria-pressed="false"><img
+                                    src="images/buy/4-4_150ml.png" alt=""></button>
+                            <button type="button" data-img="images/buy/4-4_350ml.png" aria-label="옵션 3"
+                                data-name="순정 약산성 6.5 휩 클렌저 250ml" data-price="20,000" aria-pressed="false"><img
+                                    src="images/buy/4-4_350ml.png" alt=""></button>
+                        </div>
+                        <p class="price"><b class="num">11,000</b><span>원</span></p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <section class="gift" aria-label="For Gift">
+            <hr>
+            <div class="sec-head">
+                <h2 class="sec-title"><svg class="sec-icon icon-gift" viewBox="0 0 24 32" aria-hidden="true"><path fill="#fff" d="M3 16.500 12 12l9 4.500V25l-9 4.500L3 25z"/><path fill="#FFD600" d="M12 21l9-4.500V25l-9 4.500z"/><path fill="none" d="M3 16.500 12 21l9-4.500M12 21v8.500"/><path fill="#F24E1E" d="M12 11.500C9 9.500 5.500 7.500 5.500 4.800 5.500 1.500 10 1 12 3.800 14 1 18.500 1.500 18.500 4.800c0 2.700-3.500 4.700-6.500 6.700z"/></svg>For Gift</h2>
+                <p class="sec-sub">무슨 선물할까 고민하지 말고 브랜드 카카오톡 선물하기로 바로가기</p>
+                <a class="btn" href="#">View More</a>
+                <a class="sec-all" href="#">카카오톡 선물하기<svg viewBox="0 0 8 14" aria-hidden="true"><path d="m1 1 6 6-6 6"/></svg></a>
+            </div>
+            <ul>
+                <li><a class="gift-wrap" href="#">
+                        <img src="images/gift/1.webp" alt="선물 상품 1">
+                        <span class="talk">톡별</span>
+                    </a></li>
+                <li><a class="gift-wrap" href="#">
+                        <img src="images/gift/2.jpg" alt="선물 상품 2">
+                        <span class="talk">톡별</span>
+                    </a></li>
+                <li><a class="gift-wrap" href="#">
+                        <img src="images/gift/3.jpg" alt="선물 상품 3">
+                        <span class="talk">톡별</span>
+                    </a></li>
+                <li><a class="gift-wrap" href="#">
+                        <img src="images/gift/4.jpg" alt="선물 상품 4">
+                        <span class="talk">톡별</span>
+                    </a></li>
+            </ul>
+        </section>
+        <section class="news" aria-label="What’s New">
+            <!-- 배경 이미지: src 교체 -->
+            <img class="bg" src="images/new/bg.jpg" alt="">
+            <div class="sec-head">
+                <h2 class="sec-title"><svg class="sec-icon icon-spark" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M10 4c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9z"/><path d="M19.500 2v6M16.500 5h6"/></svg>What’s New</h2>
+                <p class="sec-sub">주목! 신상이 궁금해? 설레는 신상으로 채워지는 작은 행복</p>
+                <a class="btn" href="#">View More</a>
+                <a class="sec-all" href="#">신상품 전체보기<svg viewBox="0 0 8 14" aria-hidden="true"><path d="m1 1 6 6-6 6"/></svg></a>
+            </div>
+            <div class="view">
+                <ul>
+                    <!-- 01 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="gumibalm.html" aria-label="글로이 구미 밤 상품 페이지"></a>
+                            <img class="thumb" src="images/new/1.jpg" alt="글로이 구미 밤">
+                            <img class="model" src="images/new/1-1.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <span class="badge badge-shop">올리브영</span>
+                        <div class="new-info">
+                            <p class="new-tags">#구미광 #푸딩젤리</p>
+                            <h3>글로이 구미 밤 <span class="en">2.3g</span></h3>
+                            <div class="swatches">
+                                <button type="button" class="s1" data-img="images/new/1a.png" data-color="츄잉살구" data-price="14,000"
+                                    aria-label="옵션 1" aria-pressed="false"><img src="images/new/1a.png" alt=""></button>
+                                <button type="button" class="s1" data-img="images/new/1b.png" data-color="핑크젤리" data-price="14,000"
+                                    aria-label="옵션 2" aria-pressed="false"><img src="images/new/1b.png" alt=""></button>
+                                <button type="button" class="s1" data-img="images/new/1c.png" data-color="로즈엔젤" data-price="14,000"
+                                    aria-label="옵션 3" aria-pressed="false"><img src="images/new/1c.png" alt=""></button>
+                                <button type="button" class="s1" data-img="images/new/1d.png" data-color="말랑베리" data-price="14,000"
+                                    aria-label="옵션 4" aria-pressed="false"><img src="images/new/1d.png" alt=""></button>
+                                <button type="button" class="s1" data-img="images/new/1e.png" data-color="모브구미" data-price="14,000"
+                                    aria-label="옵션 5" aria-pressed="false"><img src="images/new/1e.png" alt=""></button>
+                                <button type="button" class="s1" data-img="images/new/1f.png" data-color="체리레이어" data-price="14,000"
+                                    aria-label="옵션 6" aria-pressed="false"><img src="images/new/1f.png" alt=""></button>
+                            </div>
+                            <p class="new-price"><b class="num">14,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                    <!-- 02 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="eyeliner.html" aria-label="사각사각 아이라이터 상품 페이지"></a>
+                            <img class="thumb" src="images/new/2.jpg" alt="사각사각 아이라이터">
+                            <img class="model" src="images/new/2-2.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <div class="new-info">
+                            <p class="new-tags">#멀티스틱 #애교살</p>
+                            <h3>사각사각 아이라이터 <span class="en">1.6g</span></h3>
+                            <div class="swatches">
+                                <button type="button" class="s2" data-img="images/new/2a.png" data-color="파스텔 크림" data-price="10,000"
+                                    aria-label="옵션 1" aria-pressed="false"><img src="images/new/2a.png" alt=""></button>
+                                <button type="button" class="s2" data-img="images/new/2b.png" data-color="베어 누드" data-price="10,000"
+                                    aria-label="옵션 2" aria-pressed="false"><img src="images/new/2b.png" alt=""></button>
+                                <button type="button" class="s2" data-img="images/new/2c.png" data-color="아몬드 베이지" data-price="10,000"
+                                    aria-label="옵션 3" aria-pressed="false"><img src="images/new/2c.png" alt=""></button>
+                                <button type="button" class="s2" data-img="images/new/2d.png" data-color="텐더 피치" data-price="10,000"
+                                    aria-label="옵션 4" aria-pressed="false"><img src="images/new/2d.png" alt=""></button>
+                                <button type="button" class="s2" data-img="images/new/2e.png" data-color="트로피칼 로즈" data-price="10,000"
+                                    aria-label="옵션 5" aria-pressed="false"><img src="images/new/2e.png" alt=""></button>
+                            </div>
+                            <p class="new-price"><b class="num">10,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                    <!-- 03 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="lipserum.html" aria-label="진저슈가 립 세럼 상품 페이지"></a>
+                            <img class="thumb" src="images/new/3.jpg" alt="진저슈가 립 세럼">
+                            <img class="model" src="images/new/3-3.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <div class="new-info">
+                            <p class="new-tags">#조효진개발 #컬러립세럼</p>
+                            <h3>진저슈가 립 세럼 <span class="en">13g</span></h3>
+                            <div class="swatches">
+                                <button type="button" class="s3" data-img="images/new/3a.png" data-color="피치 콩피" data-price="14,000"
+                                    aria-label="옵션 1" aria-pressed="false"><img src="images/new/3a.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3b.png" data-color="슈가 그레이프" data-price="14,000"
+                                    aria-label="옵션 2" aria-pressed="false"><img src="images/new/3b.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3c.png" data-color="핑크 레이스" data-price="14,000"
+                                    aria-label="옵션 3" aria-pressed="false"><img src="images/new/3c.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3d.png" data-color="체리 리본" data-price="14,000"
+                                    aria-label="옵션 4" aria-pressed="false"><img src="images/new/3d.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3e.png" data-color="플럼 잼" data-price="14,000"
+                                    aria-label="옵션 5" aria-pressed="false"><img src="images/new/3e.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3f.png" data-color="모브 로즈" data-price="14,000"
+                                    aria-label="옵션 6" aria-pressed="false"><img src="images/new/3f.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3g.png" data-color="누디 베이지" data-price="14,000"
+                                    aria-label="옵션 7" aria-pressed="false"><img src="images/new/3g.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3h.png" data-color="베일 레드" data-price="14,000"
+                                    aria-label="옵션 8" aria-pressed="false"><img src="images/new/3h.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3i.png" data-color="피치 멜론" data-price="14,000"
+                                    aria-label="옵션 9" aria-pressed="false"><img src="images/new/3i.png" alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3j.png" data-color="오트 브라운" data-price="14,000"
+                                    aria-label="옵션 10" aria-pressed="false"><img src="images/new/3j.png"
+                                        alt=""></button>
+                                <button type="button" class="s3" data-img="images/new/3k.png" data-color="코지 모브" data-price="14,000"
+                                    aria-label="옵션 11" aria-pressed="false"><img src="images/new/3k.png"
+                                        alt=""></button>
+                            </div>
+                            <p class="new-price"><b class="num">14,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                    <!-- 04 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="mascara.html" aria-label="컬 픽스 마스카라 상품 페이지"></a>
+                            <img class="thumb" src="images/new/4.jpg" alt="컬 픽스 스키니 마스카라">
+                            <img class="model" src="images/new/4-4.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <div class="new-info">
+                            <p class="new-tags">#또렷컬링 #탱글픽싱</p>
+                            <h3>컬 픽스 스키니 마스카라 <span class="en">3g</span></h3>
+                            <div class="swatches">
+                                <button type="button" class="s4" data-img="images/new/4a.png" data-color="가닥 롱래쉬" data-price="14,000"
+                                    aria-label="옵션 1" aria-pressed="false"><img src="images/new/4a.png" alt=""></button>
+                                <button type="button" class="s4" data-img="images/new/4b.png" data-color="가닥 볼륨" data-price="14,000"
+                                    aria-label="옵션 2" aria-pressed="false"><img src="images/new/4b.png" alt=""></button>
+                                <button type="button" class="s4" data-img="images/new/4c.png" data-color="브라운" data-price="14,000"
+                                    aria-label="옵션 3" aria-pressed="false"><img src="images/new/4c.png" alt=""></button>
+                                <button type="button" class="s4" data-img="images/new/4d.png" data-color="블랙" data-price="14,000"
+                                    aria-label="옵션 4" aria-pressed="false"><img src="images/new/4d.png" alt=""></button>
+                                <button type="button" class="s4" data-img="images/new/4e.png" data-color="그레이 브라운" data-price="14,000"
+                                    aria-label="옵션 5" aria-pressed="false"><img src="images/new/4e.png" alt=""></button>
+                            </div>
+                            <p class="new-price"><b class="num">14,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                    <!-- 05 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="duotint.html" aria-label="듀오 픽싱 틴트 상품 페이지"></a>
+                            <img class="thumb" src="images/new/5.jpg" alt="듀오 픽싱 틴트">
+                            <img class="model" src="images/new/5-5.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <div class="new-info">
+                            <p class="new-tags">#2중잠금 #멀멀무드</p>
+                            <h3>듀오 픽싱 틴트 <span class="en">3.2g</span></h3>
+                            <div class="swatches">
+                                <button type="button" class="s5" data-img="images/new/5a.png" data-color="살짝핑크" data-price="13,000"
+                                    aria-label="옵션 1" aria-pressed="false"><img src="images/new/5a.png" alt=""></button>
+                                <button type="button" class="s5" data-img="images/new/5b.png" data-color="왠지코랄" data-price="13,000"
+                                    aria-label="옵션 2" aria-pressed="false"><img src="images/new/5b.png" alt=""></button>
+                                <button type="button" class="s5" data-img="images/new/5c.png" data-color="은근베이지" data-price="13,000"
+                                    aria-label="옵션 3" aria-pressed="false"><img src="images/new/5c.png" alt=""></button>
+                                <button type="button" class="s5" data-img="images/new/5d.png" data-color="피치인듯" data-price="13,000"
+                                    aria-label="옵션 4" aria-pressed="false"><img src="images/new/5d.png" alt=""></button>
+                                <button type="button" class="s5" data-img="images/new/5e.png" data-color="슬며시로즈" data-price="13,000"
+                                    aria-label="옵션 5" aria-pressed="false"><img src="images/new/5e.png" alt=""></button>
+                                <button type="button" class="s5" data-img="images/new/5f.png" data-color="괜히브라운" data-price="13,000"
+                                    aria-label="옵션 6" aria-pressed="false"><img src="images/new/5f.png" alt=""></button>
+                            </div>
+                            <p class="new-price"><b class="num">13,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                    <!-- 06 -->
+                    <li class="new-card has-link">
+                        <div class="frame">
+                            <a class="product-link" href="jellyprep.html" aria-label="님프 듀이 젤리 프렙 상품 페이지"></a>
+                            <img class="thumb" src="images/new/6.jpg" alt="님프 듀이 젤리 프렙 SPF35 / PA++">
+                            <img class="model" src="images/new/6-6.jpg" alt="">
+                        </div>
+                        <span class="badge">NEW</span>
+                        <div class="new-info">
+                            <p class="new-tags">#올인원프렙 #쫀득꾸미광</p>
+                            <h3>님프 듀이 젤리 프렙 SPF35 / PA++ <span class="en">30g</span></h3>
+                            <p class="new-price"><b class="num">20,000</b><span>원</span></p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <button type="button" class="arrow prev" aria-label="이전 상품"><svg viewBox="0 0 16 28">
+                    <path d="M15 1 2 14l13 13" />
+                </svg></button>
+            <button type="button" class="arrow next-btn" aria-label="다음 상품"><svg viewBox="0 0 16 28">
+                    <path d="M1 1l13 13L1 27" />
+                </svg></button>
+        </section>
+        <section class="sns" aria-label="SNS">
+            <span class="sns-bg" aria-hidden="true">Brand</span>
+            <span class="sns-bg two" aria-hidden="true">Brand</span>
+            <div class="pink" aria-hidden="true"></div>
+            <p class="tiktok">BRAND Official <b>Tiktok</b></p>
+            <!-- 영상: <video>에 src="videos/tiktok.mp4" 추가 -->
+            <video class="video-box"
+                poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='350' height='700'%3E%3Crect width='350' height='700' fill='%23CBCBCB'/%3E%3C/svg%3E"
+                autoplay muted loop playsinline></video>
+            <p class="follow">FOLLOW US<b>@brand_official</b></p>
+            <p class="insta">BRAND Official <b>Instagram</b></p>
+            <div class="banner-box">
+                <div class="banner-track">
+                    <img src="images/sns/인스타 배너_임시.png" alt="인스타그램 배너 1">
+                    <img src="images/sns/인스타 배너_임시2.png" alt="인스타그램 배너 2">
+                    <img src="images/sns/sns배너_이승미.jpg" alt="인스타그램 배너 3">
+                    <img src="images/sns/인스타 배너_임시.png" alt="인스타그램 배너 1">
+                </div>
+                <div class="sns-dots">
+                    <button type="button" aria-label="첫 번째 배너"></button>
+                    <button type="button" aria-label="두 번째 배너"></button>
+                    <button type="button" aria-label="세 번째 배너"></button>
+                </div>
+            </div>
+            <div class="icons-box">
+                <a href="#" aria-label="SNS 아이콘 1"><img src="images/sns_icon/instagram.png" alt=""></a>
+                <a href="#" aria-label="SNS 아이콘 2"><img src="images/sns_icon/facebook.png" alt=""></a>
+                <a href="#" aria-label="SNS 아이콘 3"><img src="images/sns_icon/youtube.png" alt=""></a>
+                <a href="#" aria-label="SNS 아이콘 4"><img src="images/sns_icon/tiktok.png" alt=""></a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <strong class="ft notice-label" style="--x:202;--y:37">공지</strong>
+        <a class="ft notice ro" href="#" style="--x:240;--y:37">[공지] 브랜드 개인정보처리방침 일부가 변경됩니다.</a>
+        <a class="ft more" href="#" style="--x:897;--y:37">더보기 <svg viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M6 0v12M0 6h12" />
+            </svg></a>
+        <a class="ft link ro" href="#" style="--x:202;--y:84">공지사항</a>
+        <a class="ft link ro" href="#" style="--x:326;--y:84">이용약관</a>
+        <a class="ft link ro" href="#" style="--x:450;--y:84">전자공고</a>
+        <a class="ft link ro" href="#" style="--x:575;--y:84">개인정보처리방침</a>
+        <a class="ft link ro" href="#" style="--x:749;--y:84">영상정보처리기기 운영·관리 방침</a>
+        <i class="sep" style="--x:289"></i><i class="sep" style="--x:413"></i><i class="sep" style="--x:537"></i><i
+            class="sep" style="--x:712"></i>
+        <span class="ft f-logo" style="--x:202;--y:165"><img src="images/icon/logo.svg" alt="ETUDE"></span>
+        <p class="ft info ro" style="--x:351;--y:140">(주)브랜드 대표이사 : 홍길동</p>
+        <p class="ft info ro" style="--x:351;--y:162">개인정보보호책임자 : 홍길동</p>
+        <p class="ft info ro" style="--x:351;--y:184">사업자등록번호 : 123-45-678999</p>
+        <p class="ft info ro" style="--x:351;--y:206">주소 : 인천광역시 부평구 공수천로 000 (인천로 2가)</p>
+        <p class="ft copy-r" style="--x:202;--y:269">© BRAND CORPORATION. ALL RIGHTS RESERVED.</p>
+        <details class="drop-menu" style="--x:1287">
+            <summary>Family site<svg viewBox="0 0 16 10" aria-hidden="true">
+                    <path d="M1.5 8.5 8 2l6.5 6.5" />
+                </svg></summary>
+            <ul>
+                <li><a href="#">링크 1</a></li>
+                <li><a href="#">링크 2</a></li>
+                <li><a href="#">링크 3</a></li>
+            </ul>
+        </details>
+        <details class="drop-menu" style="--x:1503">
+            <summary>site Map<svg viewBox="0 0 16 10" aria-hidden="true">
+                    <path d="M1.5 8.5 8 2l6.5 6.5" />
+                </svg></summary>
+            <ul>
+                <li><a href="#">링크 1</a></li>
+                <li><a href="#">링크 2</a></li>
+                <li><a href="#">링크 3</a></li>
+            </ul>
+        </details>
+        <h2 class="ft contact" style="--x:994;--y:142">CONTACT</h2>
+        <svg class="ico" style="--x:1107;--y:136" viewBox="0 0 20 20" aria-label="전화">
+            <path
+                d="M4 1.5 7 1l2 5-2.300 1.700c1.100 2.600 3 4.500 5.600 5.600L14 11l5 2-.5 3c-.3 1.600-1.600 2.700-3.200 2.500C7.900 17.600 2.400 12.100 1.500 4.700 1.300 3.100 2.400 1.800 4 1.500Z" />
+        </svg>
+        <svg class="ico" style="--x:1360;--y:134" viewBox="0 0 20 20" aria-label="운영 시간">
+            <circle cx="10" cy="10" r="9.200" />
+            <path d="M10 5v5l3.500 2" />
+        </svg>
+        <svg class="ico" style="--x:1107;--y:188" viewBox="0 0 20 20" aria-label="이메일">
+            <rect x="0.800" y="2" width="18.400" height="16" rx="4.500" />
+            <path d="M5 7.500 10 11l5-3.500" />
+        </svg>
+        <p class="ft con" style="--x:1142;--y:139">제품 문의 : 010-000-0000</p>
+        <p class="ft con" style="--x:1142;--y:161">고객 문의 : 1544-0000</p>
+        <p class="ft con" style="--x:1142;--y:198">대표 이메일 : honggildong12@brand.com</p>
+        <p class="ft con" style="--x:1397;--y:139">제품 문의 : 평일 13:00 ~ 17:00 (주말 및 공휴일 휴무)</p>
+        <p class="ft con" style="--x:1397;--y:161">점심 시간 : 12:00 ~ 13:30</p>
+        <!-- SNS 아이콘 자리: 링크 안에 <img> 추가 -->
+        <a class="social" href="#" aria-label="SNS 1" style="--x:1538"><img src="images/sns_icon/instagram_77.png"
+                alt=""></a>
+        <a class="social" href="#" aria-label="SNS 2" style="--x:1581"><img src="images/sns_icon/facebook_77.png"
+                alt=""></a>
+        <a class="social" href="#" aria-label="SNS 3" style="--x:1624"><img src="images/sns_icon/youtube_77.png"
+                alt=""></a>
+        <a class="social" href="#" aria-label="SNS 4" style="--x:1667"><img src="images/sns_icon/tiktok_77.png"
+                alt=""></a>
+    </footer>
+
+    <!-- 우측 하단 FAB -->
+    <div class="fab-dim"></div>
+    <div class="fab">
+        <ul class="fab-menu" id="fab-menu">
+            <li><button type="button" data-go="top"><span>HOME</span>
+                <i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M5 10.5 12 4.5l7 6V20H5z"/><path d="M3 12l9-8 9 8M5 10.5V20h14v-9.5M10 20v-5h4v5"/></svg></i></button></li>
+            <li><button type="button" data-go=".shop"><span>스토어</span>
+                <i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M4 4h16l1 5H3z"/><path d="M4 4h16l1 5a3 2.5 0 0 1-6 0a3 2.5 0 0 1-6 0a3 2.5 0 0 1-6 0zM5 12v8h14v-8M9 20v-5h6v5"/></svg></i></button></li>
+            <li><button type="button" data-go=".footer"><span>고객문의</span>
+                <i><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 4c5 0 9 3.200 9 7.500s-4 7.500-9 7.500q-1.500 0-3-.400L4 21l1.200-4.500Q3 14.500 3 11.500C3 7.200 7 4 12 4z"/><path d="M12 4c5 0 9 3.2 9 7.5s-4 7.5-9 7.5q-1.5 0-3-.4L4 21l1.2-4.5Q3 14.5 3 11.5C3 7.2 7 4 12 4zM9.8 9.3a2.3 2.2 0 1 1 3.3 2q-1.1.5-1.1 1.7M12 15.6v.1"/></svg></i></button></li>
+        </ul>
+        <button type="button" class="fab-toggle" aria-label="빠른 메뉴 열기" aria-expanded="false" aria-controls="fab-menu"></button>
+        <button type="button" class="fab-top hide" aria-label="맨 위로">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
+        </button>
+    </div>
+    <script src="notice.js"></script>
+</body>
+
+</html>
