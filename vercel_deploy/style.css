@@ -2635,4 +2635,4 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
 
 /* 42) 당겨서 튕길 때 위에 검은 화면이 보이지 않게 */
 html { background: #fff }
-html, body { overscroll-behavior-y: none }
+html { overscroll-behavior-y: none }
