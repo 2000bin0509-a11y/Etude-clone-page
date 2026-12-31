@@ -354,3 +354,6 @@
 /* 듀오 픽싱 틴트: 메인 신상품 버튼과 같은 위치를 확대 */
 .pd-crop.pd-duo-chip button > img { width: 1000%; height: 1000%; transform: translate(-33.3%, -40.8%); clip-path: circle(5% at 33.3% 40.8%) }
 .pd-duo .pd-notice li, .pd-duo .pd-desc { word-break: keep-all }
+
+/* 휴대폰·중간 화면: 맨 위에서도 상단 메뉴 배경을 흰색으로 */
+@media (max-width:1024px) { .pd-page .nav:not(.scrolled):not(.menu-open):not(.mega-open) { background: #fff } }
