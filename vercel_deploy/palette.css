@@ -358,7 +358,8 @@
 /* 휴대폰·중간 화면: 맨 위에서도 상단 메뉴 배경을 흰색으로 */
 @media (max-width:1024px) { .pd-page .nav:not(.scrolled):not(.menu-open):not(.mega-open) { background: #fff } }
 
-/* 휴대폰·중간 화면: 구매 버튼을 화면 양옆·아래 끝에 붙임 (아이폰 Safari 하단 바까지 버튼 색으로 채워짐) */
+/* 휴대폰·중간 화면: 흰 배경 띠를 화면 양옆·아래 끝에 붙이고, 그 안에 검은 버튼 (아이폰 Safari 하단 바까지 흰색으로 채워짐) */
 @media (max-width:1024px) {
-    .pd-page .pd-buy { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; width: auto; height: calc(62px + env(safe-area-inset-bottom, 0px)); margin: 0; padding-bottom: env(safe-area-inset-bottom, 0px); border-radius: 0; background-color: #333333 }
+    .pd-page .pd-buy { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; width: auto; height: calc(74px + env(safe-area-inset-bottom, 0px)); margin: 0; padding: 8px 0 calc(12px + env(safe-area-inset-bottom, 0px)); border-radius: 0; background-color: #fff }
+    .pd-page .pd-buy::before { content: ""; position: absolute; z-index: -1; left: 16px; right: 16px; top: 8px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); border-radius: 8px; background: #333333 }
 }
