@@ -2636,3 +2636,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
 /* 42) 당겨서 튕길 때 위에 검은 화면이 보이지 않게 */
 html { background: #fff }
 html { overscroll-behavior-y: none }
+
+/* 휴대폰에서 누를 때 나타나는 회색 박스 제거 */
+html { -webkit-tap-highlight-color: transparent }
