@@ -360,5 +360,5 @@
 
 /* 휴대폰·중간 화면: 구매 버튼 뒤부터 화면 아래 끝까지 흰 배경 (글자가 비치지 않게) */
 @media (max-width:1024px) {
-    .pd-page::after { content: ""; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(76px + env(safe-area-inset-bottom, 0px)); background: #fff; box-shadow: 0 140px 0 #fff; pointer-events: none }
+    .pd-page::after { content: ""; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(76px + env(safe-area-inset-bottom, 0px)); background-color: #fff }   /* pointer-events를 끄지 않아야 Safari가 하단 바를 이 색으로 채움 */
 }
