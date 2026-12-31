@@ -357,3 +357,8 @@
 
 /* 휴대폰·중간 화면: 맨 위에서도 상단 메뉴 배경을 흰색으로 */
 @media (max-width:1024px) { .pd-page .nav:not(.scrolled):not(.menu-open):not(.mega-open) { background: #fff } }
+
+/* 휴대폰·중간 화면: 구매 버튼 뒤부터 화면 아래 끝까지 흰 배경 (글자가 비치지 않게) */
+@media (max-width:1024px) {
+    .pd-page::after { content: ""; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(76px + env(safe-area-inset-bottom, 0px)); background: #fff; box-shadow: 0 140px 0 #fff; pointer-events: none }
+}
